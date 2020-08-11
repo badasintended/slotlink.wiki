@@ -20,6 +20,7 @@ _the link cable doesn't have some options because it doesn't make sense to have 
 
 > **Side**    
 > Mimics hopper placement, just try it, I can't think how to describe it haha
+<br>
 
 ### Tips
 When you forgot what button means and don't want to open this wiki, just hover the (?) icon!
