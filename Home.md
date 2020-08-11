@@ -1,5 +1,3 @@
-# slotlink
-
 ### OwO what's this?
 slotlink (with lowercase s) is a Minecraft: Java Edition mod that adds a way to linking multiple storages into one network (literally means linking slots) for easy access. Kinda like [Simple Storage Network](https://www.curseforge.com/minecraft/mc-mods/simple-storage-network) but ~~worse~~ for Fabric.
 
