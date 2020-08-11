@@ -9,10 +9,10 @@ You'll need at least this amount of items to build a small network
 
 ### Instructions
 1. Craft some basic cables and link cables    
-![](https://images2.imgbox.com/a4/18/pCq7E56X_o.png) ![](https://images2.imgbox.com/0b/4d/TDAhSZqx_o.png)
+![](https://i.imgur.com/0f0GajA.png) ![](https://i.imgur.com/qHMWFEQ.png)
 
 2. Craft a network master and a storage request block    
-![](https://images2.imgbox.com/77/b3/CTNiiKTE_o.png) ![](https://images2.imgbox.com/49/d4/NdQCWm0y_o.png)
+![](https://i.imgur.com/91B6l5P.png) ![](https://i.imgur.com/XfdrTqY.png)
 
 3. Place them however you like! Keep in mind that cables and request blocks need to be connected to master block to work.   
 Now you can access the network by right-clicking the request block.    
