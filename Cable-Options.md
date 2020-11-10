@@ -10,7 +10,7 @@ _the link cable doesn't have some options because it doesn't make sense to have 
 > Descending, a higher number will be targeted first.
 
 > **Filter**    
-> Click with items to set the filter.
+> Click with items to set the filter. Right-click to match the NBT or left-click to only match the item type.
 
 > **Toggle**    
 > How redstone will affect item transfer.
