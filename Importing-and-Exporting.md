@@ -1,4 +1,4 @@
-**As of 1.2.6, transfer cables are disabled by default. you need to enable it on the [options](https://github.com/badasintended/slotlink/wiki/Cable-Options).**
+**As of 1.2.6, transfer cables are disabled by default. you need to enable it on the [options](https://github.com/badasintended/slotlink/wiki/Filter-Options).**
 
 With release 1.0, slotlink added two more cable types, which are import and export cable!    
 As the name suggests, it used to transfer items from or into the network.
